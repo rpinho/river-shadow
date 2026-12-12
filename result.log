@@ -1,0 +1,15 @@
+2017-08-21 143 56 selection matches
+2017-08-21 main 29 0.5 1 0.1 [0]
+changes [0.5, -0.1, 0.3] positive 26 durations Counter({75.0: 2599, 60.0: 64, 90.0: 34})
+exact spacing only 25 0.55 0.05
+2017-08-21 early 26 0.025 6 0.05 [13, 14]
+2017-08-21 paired 23 0.6 1 0.1 [0]
+2018-08-21 paired 23 0.0 27 0.1 [12]
+2024-04-08 209 96 selection matches
+2024-04-08 main 35 0.4 1 0.05 [0]
+changes [0.6, 0.0, 0.3] positive 31 durations Counter({75.0: 3253, 90.0: 1, 60.0: 1})
+exact spacing only 34 0.4 0.05
+2024-04-08 early 32 0.05 2 0.05 [-15, 0]
+2024-04-08 paired 25 0.4 1 0.05 [0]
+2025-04-08 paired 25 -0.05 31 0.05 [-10, -8, -3, 3, 5, 6, 11, 12]
+shared 6
